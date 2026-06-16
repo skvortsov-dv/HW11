@@ -1,8 +1,8 @@
 import java.time.LocalDate;
 
 public class B {
-    public static void checkForNeedLiteOrNormalVersion(int os, int year) {
-        int currentYear = LocalDate.now().getYear();
+    public static void checkVersion(int os, int year) {
+        int currentYear = 2015;
 
         if (os == 0 && currentYear > year) {
             System.out.println("Установите облегченную версию приложения для iOS по ссылке");
@@ -16,8 +16,8 @@ public class B {
     }
 
     public static void main(String[] args) {
-        checkForNeedLiteOrNormalVersion(0,2025);
-        checkForNeedLiteOrNormalVersion(0,2026);
-        checkForNeedLiteOrNormalVersion(0,2027);
+        checkVersion(0,2025);
+        checkVersion(0,2026);
+        checkVersion(0,2027);
     }
 }
