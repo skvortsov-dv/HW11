@@ -1,5 +1,5 @@
 public class C {
-    public static int findDeliveryTime (int deliveryDistance) {
+    public static int findDeliveryTime(int deliveryDistance) {
         int deliveryTime;
 
         if (deliveryDistance <= 20) {

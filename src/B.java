@@ -16,8 +16,8 @@ public class B {
     }
 
     public static void main(String[] args) {
-        checkVersion(0,2025);
-        checkVersion(0,2026);
-        checkVersion(0,2027);
+        checkVersion(0, 2025);
+        checkVersion(0, 2026);
+        checkVersion(0, 2027);
     }
 }
